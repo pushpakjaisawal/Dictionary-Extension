@@ -75,6 +75,7 @@ Your data stays on your device.
 ---
 
 ## 🚀 Installation
+First Download the "build_lexiquick.py" file
 
 ### 1️⃣ Generate the Extension
 
